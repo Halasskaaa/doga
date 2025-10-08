@@ -1,0 +1,29 @@
+﻿<Window x:Class="doga.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:doga"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+	<Grid>
+		<ListBox x:Name="lbox_nev" Margin="0,0,613,0" SelectionMode="Single" SelectionChanged="lbox_nev_SelectionChanged"/>
+
+		<Label Content="Név: " FontWeight="Bold" x:Name="lblNev" HorizontalAlignment="Left" Margin="211,17,0,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<Label Content="Beosztás: " FontWeight="Bold" x:Name="lblBeosztas" HorizontalAlignment="Left" Margin="211,48,0,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<Label Content="EMail: " FontWeight="Bold" x:Name="lblEmail" HorizontalAlignment="Left" Margin="211,81,0,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<Label Content="Telefonszám: " FontWeight="Bold" x:Name="lblTelefon" HorizontalAlignment="Left" Margin="212,114,0,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<Label Content="Fizetés: " FontWeight="Bold" x:Name="lblFizetes" HorizontalAlignment="Left" Margin="212,148,0,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<Label Content="Kor: " FontWeight="Bold" x:Name="lblNem" HorizontalAlignment="Left" Margin="214,185,0,0" VerticalAlignment="Top" Height="28" Width="205"/>
+
+		<TextBox x:Name="txtBox_name" TextWrapping="Wrap" Text="Név:" Margin="464,18,124,0" VerticalAlignment="Top" Height="28"/>
+		<ComboBox x:Name="cmBox_beosztas" Margin="466,53,123,0" VerticalAlignment="Top" Height="28"/>
+		<TextBox x:Name="txtBox_Email" TextWrapping="Wrap" Text="E-Mail:" Margin="466,89,122,0" VerticalAlignment="Top" Height="28"/>
+		<TextBox x:Name="txtBox_telefonszam" TextWrapping="Wrap" Text="Telefonszám:" Margin="468,126,122,0" VerticalAlignment="Top" Height="28"/>
+		<TextBox x:Name="txtBox_fizetes" TextWrapping="Wrap" Text="Fizetés:" Margin="468,163,120,0" VerticalAlignment="Top" Height="28"/>
+		<RadioButton x:Name="rdBtn_ferfi" Content="Férfi"  Margin="472,199,124,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<RadioButton x:Name="rdBtn_no" Content="Nő"  Margin="472,227,122,0" VerticalAlignment="Top" Height="28" Width="205"/>
+		<Button x:Name="btn_adatfel" Content="Adatfelvétel" Margin="472,265,116,0" VerticalAlignment="Top" Height="28" Click="btn_adatfel_Click"/>
+
+	</Grid>
+</Window>
